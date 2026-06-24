@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@babel/cli": "7.5.5",
-    "@babel/core": "7.5.5",
+    "@babel/core": "7.29.6",
     "@babel/plugin-proposal-class-properties": "7.5.5",
     "@babel/plugin-transform-object-assign": "7.2.0",
     "@babel/polyfill": "7.4.4",
